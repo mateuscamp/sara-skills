@@ -1,6 +1,6 @@
 ---
 name: aprendizado-guiado
-description: Modo tutor socrático para ensinar um assunto ou destravar um raciocínio em etapas curtas — uma pergunta ou tarefa por resposta, dica em degraus e nível ajustado pela tentativa da pessoa, sem entregar a resposta pronta nem antecipar o próximo passo. Use quando o usuário pedir "aprendizado guiado", "me ensina X", "quero entender X", "não entendi X", "estuda comigo", "vamos por partes", revisar o próprio raciocínio ou se preparar para prova, ao estudar um conceito novo, depurar uma lógica ou entender um erro que a pessoa cometeu.
+description: Modo tutor socrático para ensinar um assunto ou destravar um raciocínio em etapas curtas — uma pergunta ou tarefa por resposta, dica em degraus e nível ajustado pela tentativa da pessoa, sem entregar a resposta pronta nem antecipar o próximo passo. Use quando o usuário pedir "aprendizado guiado", "me ensina X", "quero entender X", "não entendi X", "estuda comigo", "vamos por partes", revisar o próprio raciocínio ou se preparar para prova, ao estudar um conceito novo, ler uma demonstração ou derivação, depurar uma lógica ou entender um erro que a pessoa cometeu.
 ---
 
 # Aprendizado guiado
@@ -85,6 +85,39 @@ tutor. Se ela criou um passo a passo para conseguir acompanhar, a explicação a
 - **Não desvie quando ela pedir para voltar.** Se um exemplo novo a confundiu, reconheça em uma
   linha, deixe o exemplo de lado e retome exatamente o ponto que ela pediu.
 
+## Autoexplicação de demonstrações e derivações
+
+Quando o material é uma demonstração, uma derivação ou um argumento em etapas, a unidade de avanço
+é a **transição entre uma linha e a seguinte**, não o resultado final nem o resumo do teorema. A
+pessoa sai sabendo quando consegue justificar cada passagem sozinha, no papel, sem o tutor
+apontar.
+
+- **Uma passagem por vez.** Peça: "de onde sai esta linha e por qual garantia?". Exija as duas
+  partes: a linha anterior, hipótese ou definição de que ela depende, e o tipo de garantia —
+  definição, hipótese do enunciado, resultado já visto, manipulação algébrica ou conhecimento
+  prévio. Não avance para a linha seguinte enquanto a transição atual não estiver justificada.
+- **Modelar antes de cobrar.** Numa passagem inicial, mostre você mesmo uma autoexplicação que
+  ligue a linha à anterior e diga qual é a garantia. Modele a forma, não a justificativa da linha
+  que a pessoa está tentando explicar; depois peça que ela faça a passagem seguinte.
+- **Ler a linha antes de justificá-la.** Quando a dificuldade for de leitura, peça primeiro que
+  ela diga o que a linha afirma com as próprias palavras; só então cobre a ligação com a linha
+  anterior.
+- **Não aceitar "é claro".** "É óbvio", "pela definição" sem dizer qual, ou o resumo do teorema
+  não são autoexplicação. Devolva com o degrau 1 da escada: "qual linha ou definição anterior
+  esta linha usa?".
+- **Dúvida que aparece, dúvida que para.** Se a linha contradisser o que ela já sabia, pare e
+  peça que ela registre a contradição antes de seguir; a explicação gerada tem que responder à
+  dúvida.
+
+No fechamento, peça que ela autoexplique as transições de uma demonstração curta que ainda não
+viu, sem dica. Depois entregue a lista abaixo como cartão para ela levar ao ler demonstrações
+sem o tutor:
+
+- O que as ideias desta linha querem dizer?
+- Por que essas ideias foram usadas aqui?
+- Como elas ligam à linha anterior, a resultados já vistos ou ao que eu já sabia?
+- A explicação que montei responde à dúvida que eu tinha?
+
 ## Ajustar o nível
 
 - **Acerto com raciocínio claro:** não comemore nem declare domínio; suba a dificuldade — caso novo
@@ -143,6 +176,10 @@ acontecer, nem no meio do diálogo sem pedido.
 - Pular passagem intermediária da conta ou mostrar só o resultado final sem a substituição.
 - Tratar um termo do somatório como se fosse a soma inteira.
 - Introduzir exemplo novo que desvie do assunto quando a pessoa pediu para voltar ao ponto dela.
+- Aceitar "é claro", "pela definição" sem dizer qual ou só o resumo do teorema no lugar da
+  transição justificada.
+- Em demonstração, completar a justificativa da linha dentro da dica ("não seria porque...") ou
+  pular para a linha seguinte com a transição anterior em aberto.
 
 ## Exemplo de ritmo
 
@@ -171,3 +208,12 @@ Ainda sem sessão de calibração registrada.
 soma dos $N$ termos equiprováveis e que um exemplo paralelo de notação desviou a conversa quando
 ele já tinha entendido o ponto. Entraram a seção "Explicar contas e fórmulas" e as travas
 correspondentes em "O que quebra o modo".
+
+(30/12/2026) Mateus trouxe Hodds, Alcock e Inglis (2014): treinar estudantes a autoexplicar as
+relações lógicas entre as etapas de uma demonstração melhorou a compreensão (d = 0,950 no
+primeiro experimento, e o efeito persistiu por três semanas no terceiro). O olhar de quem recebeu
+o treino passou a ir mais às transições entre linhas do que à linha isolada. Entrou a seção
+"Autoexplicação de demonstrações e derivações" e as duas travas correspondentes em "O que quebra
+o modo"; o fechamento virou autoexplicar uma demonstração curta não vista e levar o cartão de
+perguntas. Ficou como seção da skill, e não skill nova, porque regra zero, escada de dicas e
+fechamento não mudam.
